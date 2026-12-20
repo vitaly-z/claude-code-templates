@@ -1,14 +1,147 @@
 {
-  "lastUpdated": "2026-12-19T08:58:04.239950+00:00",
-  "totalJobs": 1315,
+  "lastUpdated": "2026-12-20T09:05:07.303726+00:00",
+  "totalJobs": 1319,
   "sources": [
     "Anthropic",
     "Ashby",
     "Greenhouse",
     "HackerNews",
-    "Lever"
+    "Lever",
+    "RemoteOK"
   ],
   "jobs": [
+    {
+      "id": "gr-sonyinteractiveentertainmentglobal-6208604004",
+      "company": "PlayStation Global",
+      "position": "Senior Software Engineer - AI & Agentic Architecture",
+      "location": "United States, Aliso Viejo, CA",
+      "locations": [
+        "United States, Aliso Viejo, CA"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Why Sony Interactive Entertainment? Sony Interactive Entertainment isn’t just the Best Place to Play — it’s also the Best Place to Work. Sony Interactive Entertainment (SIE) is the company behind the PlayStation brand. As a subsidiary of Sony Group Corporation, we’re part of a proud legacy of...",
+      "applyUrl": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6208604004",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6208604004",
+      "postedAt": "2026-12-19T18:17:15-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Rust",
+        "Go",
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Java",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-sonyinteractiveentertainmentglobal-6232155004",
+      "company": "PlayStation Global",
+      "position": "Senior Software Engineer AI (Contractor)",
+      "location": "United States, Aliso Viejo, CA",
+      "locations": [
+        "United States, Aliso Viejo, CA"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Why Sony Interactive Entertainment? Sony Interactive Entertainment isn’t just the Best Place to Play — it’s also the Best Place to Work. Sony Interactive Entertainment (SIE) is the company behind the PlayStation brand. As a subsidiary of Sony Group Corporation, we’re part of a proud legacy of...",
+      "applyUrl": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6232155004",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6232155004",
+      "postedAt": "2026-12-19T18:17:15-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Rust",
+        "Go",
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Java",
+        "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "as-userflow-ce9cdb76-d11e-4e7c-a1c0-836b4a39ab30",
+      "company": "Userflow",
+      "position": "Senior Site Reliability Engineer (SRE / DevOps)",
+      "location": "Canada · Remote",
+      "locations": [
+        "Canada",
+        "Remote"
+      ],
+      "remote": true,
+      "salary": "CA$140K – CA$170K",
+      "description": "Userflow is a product adoption platform used by hundreds of SaaS companies to onboard and guide their users in-app. Here's the role:\n\n\nSENIOR SITE RELIABILITY ENGINEER (SRE / DEVOPS)\n\nLevel: Senior · Team: Platform / Engineering · Reports to: CTO · Location: Canada (Remote)\n\n\nABOUT US\n\nWe help our...",
+      "applyUrl": "https://jobs.ashbyhq.com/userflow/ce9cdb76-d11e-4e7c-a1c0-836b4a39ab30",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/userflow/ce9cdb76-d11e-4e7c-a1c0-836b4a39ab30",
+      "postedAt": "2026-12-19T17:56:36.327+00:00",
+      "tags": [
+        "Claude Code",
+        "JavaScript",
+        "PostgreSQL",
+        "AWS",
+        "GCP",
+        "Kubernetes",
+        "MySQL"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "anth-5515771008",
+      "company": "Anthropic",
+      "position": "Finance Systems Integration Engineer",
+      "location": "San Francisco, CA",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "We're looking for a Finance Systems Integration Engineer to design, build and run the integrations that connect our finance systems with our suppliers and partners. Your primary focus is iPaaS and supply chain B2B integrations: exchanging purchase orders, acknowledgements, advance ship notices and...",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008",
+      "postedAt": "2026-12-19T16:47:23-05:00",
+      "tags": [
+        "Claude Code",
+        "TypeScript",
+        "Python",
+        "Cursor",
+        "Copilot",
+        "Java",
+        "MCP",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "le-exowatt-dd76f84c-43c2-457b-b0ed-71ca14481d3e",
+      "company": "Exowatt",
+      "position": "Physical Systems & AI Spring Intern (Austin)",
+      "location": "Austin, TX · Miami, FL",
+      "locations": [
+        "Austin, TX",
+        "Miami, FL"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Exowatt is a frontier power company pioneering clean, firm energy to sustainably power the AI era. Its flagship technology, the Exowatt P3, was named one of TIME’s Best Inventions of 2026. The modular system captures solar energy, stores it as heat and dispatches electricity on demand. Founded in...",
+      "applyUrl": "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e",
+      "source": "Lever",
+      "sourceUrl": "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e",
+      "postedAt": "2026-12-19T11:43:28.120000+00:00",
+      "tags": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "companyIcon": ""
+    },
     {
       "id": "as-harvey-5136dcd2-40d8-4ebb-81b0-833c2e1785e3",
       "company": "Harvey",
@@ -823,6 +956,31 @@
       "companyIcon": ""
     },
     {
+      "id": "rok-remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+      "company": "Motorola Solutions",
+      "position": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+      "location": "Remote (Latin America)",
+      "locations": [
+        "Latin America"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Company Overview At Motorola Solutions, we believe that everything starts with our people. We’re a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+      "postedAt": "2026-12-18T13:40:09+00:00",
+      "tags": [
+        "Claude Code",
+        "TypeScript",
+        "Azure",
+        "Cursor",
+        "Copilot",
+        "Angular"
+      ],
+      "companyIcon": ""
+    },
+    {
       "id": "gr-coinbase-8198065",
       "company": "Coinbase",
       "position": "Senior Technical Program Manager, Base & Wallet",
@@ -881,19 +1039,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-fivetran-8224089003",
+      "id": "gr-fivetran-8211530003",
       "company": "Fivetran",
       "position": "Staff Product Operations Manager",
-      "location": "Denver, Colorado, United States, AMER",
+      "location": "Oakland, California, United States, AMER",
       "locations": [
-        "Denver, Colorado, United States, AMER"
+        "Oakland, California, United States, AMER"
       ],
       "remote": false,
       "salary": "",
       "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more...",
-      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=8224089003",
+      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=8211530003",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=8224089003",
+      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=8211530003",
       "postedAt": "2026-12-18T13:15:45-05:00",
       "tags": [
         "Claude Code",
@@ -922,19 +1080,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-systemstechnologyresearch-4728527006",
+      "id": "gr-systemstechnologyresearch-4728422006",
       "company": "STR",
       "position": "Software Developer - Business Applications & Analytics",
-      "location": "Arlington, VA",
+      "location": "Woburn, MA",
       "locations": [
-        "Arlington, VA"
+        "Woburn, MA"
       ],
       "remote": false,
       "salary": "$111,000 - $145,000",
       "description": "STR is seeking a motivated and versatile Software Developer to join our Strategic Projects, Analytics & Applications (SPAA) team within the Operations Division. SPAA is responsible for developing and sustaining enterprise business capabilities through cross-functional project execution, business...",
-      "applyUrl": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4728527006",
+      "applyUrl": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4728422006",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4728527006",
+      "sourceUrl": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4728422006",
       "postedAt": "2026-12-18T13:14:11-05:00",
       "tags": [
         "Claude Code",
@@ -1119,19 +1277,19 @@
       "companyIcon": "https://fivetran.com/favicon.ico"
     },
     {
-      "id": "gr-fivetran-7865591003",
+      "id": "gr-fivetran-7865559003",
       "company": "Fivetran",
       "position": "Senior Software Engineer, Metadata",
-      "location": "Oakland, California, United States",
+      "location": "Denver, Colorado, United States, AMER",
       "locations": [
-        "Oakland, California, United States"
+        "Denver, Colorado, United States, AMER"
       ],
       "remote": false,
       "salary": "",
       "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more...",
-      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=7865591003",
+      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=7865559003",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=7865591003",
+      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=7865559003",
       "postedAt": "2026-12-18T12:22:08-05:00",
       "tags": [
         "Claude Code",
@@ -2140,62 +2298,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-sonyinteractiveentertainmentglobal-6208604004",
-      "company": "PlayStation Global",
-      "position": "Senior Software Engineer - AI & Agentic Architecture",
-      "location": "United States, Aliso Viejo, CA",
-      "locations": [
-        "United States, Aliso Viejo, CA"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Why Sony Interactive Entertainment? Sony Interactive Entertainment isn’t just the Best Place to Play — it’s also the Best Place to Work. Sony Interactive Entertainment (SIE) is the company behind the PlayStation brand. As a subsidiary of Sony Group Corporation, we’re part of a proud legacy of...",
-      "applyUrl": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6208604004",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6208604004",
-      "postedAt": "2026-12-17T17:31:54-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Rust",
-        "Go",
-        "AWS",
-        "Docker",
-        "Kubernetes",
-        "Java",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-sonyinteractiveentertainmentglobal-6232155004",
-      "company": "PlayStation Global",
-      "position": "Senior Software Engineer AI (Contractor)",
-      "location": "United States, Aliso Viejo, CA",
-      "locations": [
-        "United States, Aliso Viejo, CA"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Why Sony Interactive Entertainment? Sony Interactive Entertainment isn’t just the Best Place to Play — it’s also the Best Place to Work. Sony Interactive Entertainment (SIE) is the company behind the PlayStation brand. As a subsidiary of Sony Group Corporation, we’re part of a proud legacy of...",
-      "applyUrl": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6232155004",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6232155004",
-      "postedAt": "2026-12-17T17:31:54-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Rust",
-        "Go",
-        "AWS",
-        "Docker",
-        "Kubernetes",
-        "Java",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "as-blank-metal-261e505f-392f-4b30-ab10-9ff3217413ca",
       "company": "Blank Metal",
       "position": "AI Training Engineer",
@@ -2999,19 +3101,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-axon-8009627003",
+      "id": "gr-axon-8222715003",
       "company": "Axon",
       "position": "Staff Site Reliability Engineer",
-      "location": "Seattle, Washington, United States",
+      "location": "Atlanta, Georgia, United States",
       "locations": [
-        "Seattle, Washington, United States"
+        "Atlanta, Georgia, United States"
       ],
       "remote": false,
       "salary": "",
       "description": "Join Axon and be a Force for Good. At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out...",
-      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/8009627003",
+      "applyUrl": "https://job-boards.greenhouse.io/axon/jobs/8222715003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/8009627003",
+      "sourceUrl": "https://job-boards.greenhouse.io/axon/jobs/8222715003",
       "postedAt": "2026-12-17T10:42:43-05:00",
       "tags": [
         "Claude Code",
@@ -3329,31 +3431,24 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-bybit-5015081101",
+      "id": "gr-bybit-4908928101",
       "company": "Bybit",
       "position": "Principal Backend Development Engineer",
-      "location": "Abu Dhabi, UAE · Kuala Lumpur, Malaysia",
+      "location": "Kuala Lumpur, Malaysia",
       "locations": [
-        "Abu Dhabi, UAE",
         "Kuala Lumpur, Malaysia"
       ],
       "remote": false,
       "salary": "",
       "description": "About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem...",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/5015081101",
+      "applyUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/4908928101",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/5015081101",
+      "sourceUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/4908928101",
       "postedAt": "2026-12-17T01:36:14-05:00",
       "tags": [
         "Claude Code",
-        "Go",
-        "Firebase",
-        "Kubernetes",
         "Cursor",
-        "Copilot",
-        "Java",
-        "Redis",
-        "MySQL"
+        "Java"
       ],
       "companyIcon": ""
     },
@@ -3972,19 +4067,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-samsara-8109358",
+      "id": "gr-samsara-7752678",
       "company": "Samsara",
       "position": "Staff Software Engineer, DevEx",
-      "location": "Remote - Canada",
+      "location": "Remote - US",
       "locations": [
-        "Remote - Canada"
+        "Remote - US"
       ],
       "remote": true,
       "salary": "",
       "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/7752678?gh_jid=7752678",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/7752678?gh_jid=7752678",
       "postedAt": "2026-12-16T12:21:40-05:00",
       "tags": [
         "Claude Code",
@@ -4100,19 +4195,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-tailscale-4721714005",
+      "id": "gr-tailscale-4721713005",
       "company": "Tailscale",
       "position": "Software Engineer, Strategic Projects",
-      "location": "Remote (United States)",
+      "location": "Remote (Canada)",
       "locations": [
-        "Remote (United States)"
+        "Remote (Canada)"
       ],
       "remote": true,
       "salary": "",
       "description": "Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break...",
-      "applyUrl": "https://job-boards.greenhouse.io/tailscale/jobs/4721714005",
+      "applyUrl": "https://job-boards.greenhouse.io/tailscale/jobs/4721713005",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/tailscale/jobs/4721714005",
+      "sourceUrl": "https://job-boards.greenhouse.io/tailscale/jobs/4721713005",
       "postedAt": "2026-12-16T11:13:51-05:00",
       "tags": [
         "Claude Code",
@@ -5233,7 +5328,7 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-toast-8333416",
+      "id": "gr-toast-8038744",
       "company": "Toast",
       "position": "Android Software Engineer",
       "location": "Dublin, Ireland",
@@ -5243,9 +5338,9 @@
       "remote": false,
       "salary": "",
       "description": "Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy. Are you interested in using the latest technology to help our customers build amazing relationships with their...",
-      "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8333416",
+      "applyUrl": "https://careers.toasttab.com/jobs?gh_jid=8038744",
       "source": "Greenhouse",
-      "sourceUrl": "https://careers.toasttab.com/jobs?gh_jid=8333416",
+      "sourceUrl": "https://careers.toasttab.com/jobs?gh_jid=8038744",
       "postedAt": "2026-12-15T16:03:41-05:00",
       "tags": [
         "Claude Code",
@@ -6132,7 +6227,7 @@
       ],
       "remote": false,
       "salary": "",
-      "description": "About NewsBreak NewsBreak is a Francisco Partners-backed Series C unicorn on a mission to become the category-defining AI company for everyday local life. NewsBreak reaches 40 million monthly active users, generates hundreds of millions of dollars in revenue and is highly profitable.Powered by our...",
+      "description": "About NewsBreak NewsBreak is a Francisco Partners-backed Series C unicorn on a mission to become the category-defining AI company for everyday local life. NewsBreak reaches 40 million monthly active users, generates hundreds of millions of dollars in revenue and is highly profitable. Powered by our...",
       "applyUrl": "https://job-boards.greenhouse.io/newsbreak/jobs/4735084006",
       "source": "Greenhouse",
       "sourceUrl": "https://job-boards.greenhouse.io/newsbreak/jobs/4735084006",
@@ -8886,19 +8981,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-powerdigitalmarketing-5219543007",
+      "id": "gr-powerdigitalmarketing-5216084007",
       "company": "Power Digital",
       "position": "Data Engineer, AI & Analytics",
-      "location": "Remote - Argentina",
+      "location": "Remote - Colombia",
       "locations": [
-        "Remote - Argentina"
+        "Remote - Colombia"
       ],
       "remote": true,
       "salary": "",
       "description": "Who We Are: Power Digital is an AI-Native Growth Firm built at the intersection of world-class talent and proprietary technology. We help leading and emerging brands grow by combining deep vertical expertise, strategic thinking, and enterprise intelligence to drive measurable business outcomes. For...",
-      "applyUrl": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5219543007",
+      "applyUrl": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5216084007",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5219543007",
+      "sourceUrl": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5216084007",
       "postedAt": "2026-12-10T16:34:29-05:00",
       "tags": [
         "Claude Code",
@@ -8910,19 +9005,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-powerdigitalmarketing-5295906007",
+      "id": "gr-powerdigitalmarketing-5285336007",
       "company": "Power Digital",
       "position": "Data Engineer, Marketing Science",
-      "location": "Remote - Mexico",
+      "location": "Remote - Colombia",
       "locations": [
-        "Remote - Mexico"
+        "Remote - Colombia"
       ],
       "remote": true,
       "salary": "",
       "description": "Who We Are: Power Digital is an AI-Native Growth Firm built at the intersection of world-class talent and proprietary technology. We help leading and emerging brands grow by combining deep vertical expertise, strategic thinking, and enterprise intelligence to drive measurable business outcomes. For...",
-      "applyUrl": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5295906007",
+      "applyUrl": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5285336007",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5295906007",
+      "sourceUrl": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5285336007",
       "postedAt": "2026-12-10T16:34:29-05:00",
       "tags": [
         "Claude Code",
@@ -15302,7 +15397,7 @@
         "Canada"
       ],
       "remote": true,
-      "salary": "",
+      "salary": "CA$140K – CA$180K",
       "description": "Userflow is a product adoption platform used by hundreds of SaaS companies to onboard and guide their users in-app. Here's the role:\n\n\nABOUT US\n\nUserflow is a product adoption platform that leads with the product, helping our customers' users see the value in their products. AI is now at the center...",
       "applyUrl": "https://jobs.ashbyhq.com/userflow/0dc47c56-4d6c-49fe-9476-40f747bb6977",
       "source": "Ashby",
@@ -15484,19 +15579,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-mozilla-8324482",
+      "id": "gr-mozilla-8324476",
       "company": "Mozilla",
       "position": "Contract Senior Data Analyst, Firefox",
-      "location": "Remote Germany",
+      "location": "Remote UK",
       "locations": [
-        "Remote Germany"
+        "Remote UK"
       ],
       "remote": true,
       "salary": "",
       "description": "The Gecko platform is the core engine of our product experience. To maintain competitiveness and user satisfaction, we must move beyond surface-level metrics to understand the deep correlations between engine performance and real-world user behavior. We currently face challenges with data quality,...",
-      "applyUrl": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
+      "applyUrl": "https://job-boards.greenhouse.io/mozilla/jobs/8324476",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
+      "sourceUrl": "https://job-boards.greenhouse.io/mozilla/jobs/8324476",
       "postedAt": "2026-12-01T15:08:40-05:00",
       "tags": [
         "Claude Code",
@@ -15626,19 +15721,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-affirm-8011038003",
+      "id": "gr-affirm-8011040003",
       "company": "Affirm",
       "position": "Staff Product Manager, Consumer Growth Loyalty",
-      "location": "Remote US",
+      "location": "Remote Canada",
       "locations": [
-        "Remote US"
+        "Remote Canada"
       ],
       "remote": true,
-      "salary": "$230,000 - $290,000",
+      "salary": "$181,000 - $241,000",
       "description": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Product team The Product team listens to our customers’ needs and translates those insights into a clear...",
-      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8011038003",
+      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8011040003",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/8011038003",
+      "sourceUrl": "https://job-boards.greenhouse.io/affirm/jobs/8011040003",
       "postedAt": "2026-12-01T14:26:48-05:00",
       "tags": [
         "Claude Code",
@@ -16172,19 +16267,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-assemblyai-4747368005",
+      "id": "gr-assemblyai-4747340005",
       "company": "AssemblyAI",
       "position": "Forward Deployed Engineer, Triage",
-      "location": "Singapore",
+      "location": "San Francisco",
       "locations": [
-        "Singapore"
+        "San Francisco"
       ],
       "remote": false,
       "salary": "$115,000 - $135,000",
       "description": "Why AssemblyAI AssemblyAI builds the best-in-class Voice AI models powering the next generation of voice applications. We have a lab, and we also power our own models in our own proprietary inference environment. Our models serve 500M+ inference calls monthly, and process nearly 2 million hours of...",
-      "applyUrl": "https://job-boards.greenhouse.io/assemblyai/jobs/4747368005",
+      "applyUrl": "https://job-boards.greenhouse.io/assemblyai/jobs/4747340005",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/assemblyai/jobs/4747368005",
+      "sourceUrl": "https://job-boards.greenhouse.io/assemblyai/jobs/4747340005",
       "postedAt": "2026-11-30T11:21:58-05:00",
       "tags": [
         "Claude Code",
@@ -29599,19 +29694,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-babylist-5678188004",
+      "id": "gr-babylist-6103791004",
       "company": "Babylist",
       "position": "Staff Software Engineer",
-      "location": "Canada",
+      "location": "United States",
       "locations": [
-        "Canada"
+        "United States"
       ],
       "remote": false,
       "salary": "",
       "description": "What The Role Is As a Staff Engineer at Babylist, you own some of our hardest domains and decide where they go. Millions of families depend on what we build. Agents write most of the code now. So the hard part is yours: what to build, how it should work and whether what shipped was right. You're...",
-      "applyUrl": "https://job-boards.greenhouse.io/babylist/jobs/5678188004",
+      "applyUrl": "https://job-boards.greenhouse.io/babylist/jobs/6103791004",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/babylist/jobs/5678188004",
+      "sourceUrl": "https://job-boards.greenhouse.io/babylist/jobs/6103791004",
       "postedAt": "2026-09-03T17:15:06-04:00",
       "tags": [
         "Claude Code",
