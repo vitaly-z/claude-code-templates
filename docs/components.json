@@ -27216,7 +27216,7 @@
       },
       "serverCard": {
         "url": "https://mcp.aitmpl.com/mcp/server-card",
-        "checkedAt": "2026-12-21T10:12:30Z",
+        "checkedAt": "2026-12-22T09:55:02Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -27974,7 +27974,7 @@
       },
       "serverCard": {
         "url": "https://mcp.gitranks.com/mcp/server-card",
-        "checkedAt": "2026-12-21T10:12:30Z",
+        "checkedAt": "2026-12-22T09:55:02Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -28123,7 +28123,7 @@
       },
       "serverCard": {
         "url": "https://huggingface.co/mcp/server-card",
-        "checkedAt": "2026-12-20T09:05:19Z",
+        "checkedAt": "2026-12-22T09:55:02Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -29996,7 +29996,7 @@
       },
       "serverCard": {
         "url": "https://mcp.alphai.io/mcp/server-card",
-        "checkedAt": "2026-12-21T10:12:30Z",
+        "checkedAt": "2026-12-22T09:55:02Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -30075,16 +30075,17 @@
       },
       "serverCard": {
         "url": "https://mcp.feraterra.app/mcp/server-card",
-        "checkedAt": "2026-12-21T10:12:30Z",
+        "checkedAt": "2026-12-22T09:55:02Z",
         "valid": false,
         "errors": [
           "/ '$schema' is a required property",
-          "/description '23-tool Live Polymarket @username & Hyperliquid 0x Whale Copy-Alpha, $0.01 Top-1 Live Pulse, Top-Whale Open Positions, Cross-Venue Delta Hedger, Post-Only L2 Limit-Ladder Builder, Multi-"
+          "/description '31-tool non-custodial Live Polymarket @username & Hyperliquid 0x Whale Copy-Alpha, Pre-Trade L2 Risk Firewall, Polymarket Resolution Fine-Print & UMA Dispute Scanner, Cross-Contract Mono",
+          "/title 'Fera Terra: Live Polymarket & Hyperliquid Whale Copy-Alpha, Pre-Trade L2 Firewall, Endgame Bonds & L3 Sim MCP' is too long"
         ],
         "endpointMatches": true,
         "name": "app.feraterra/mcp-server-feraterra",
-        "version": "3.9.4",
-        "title": "Fera Terra: Live Polymarket & Hyperliquid Whale Copy-Alpha, Open Positions, Arb & L2 Ladder MCP",
+        "version": "3.9.8",
+        "title": "Fera Terra: Live Polymarket & Hyperliquid Whale Copy-Alpha, Pre-Trade L2 Firewall, Endgame Bonds & L",
         "websiteUrl": "https://feraterra.app",
         "repository": "https://gitlab.com/feraterra/mcp-server-feraterra.git",
         "protocolVersions": []
@@ -30433,7 +30434,7 @@
       },
       "serverCard": {
         "url": "https://mcp.openany.si/server-card",
-        "checkedAt": "2026-12-21T10:12:30Z",
+        "checkedAt": "2026-12-22T09:55:02Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -30628,7 +30629,7 @@
       },
       "serverCard": {
         "url": "https://mcp.bulkpublish.com/mcp/server-card",
-        "checkedAt": "2026-12-21T10:12:30Z",
+        "checkedAt": "2026-12-22T09:55:02Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -30759,12 +30760,12 @@
       },
       "serverCard": {
         "url": "https://api.databuddy.cc/v1/mcp/server-card",
-        "checkedAt": "2026-12-21T10:12:30Z",
+        "checkedAt": "2026-12-22T09:55:02Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
         "name": "cc.databuddy/databuddy",
-        "version": "fa3660a",
+        "version": "3357710",
         "title": "Databuddy",
         "websiteUrl": "https://www.databuddy.cc",
         "repository": null,
@@ -31253,7 +31254,7 @@
       },
       "serverCard": {
         "url": "https://mcp.pageree.com/server-card",
-        "checkedAt": "2026-12-21T10:12:30Z",
+        "checkedAt": "2026-12-22T09:55:02Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -31412,7 +31413,7 @@
       },
       "serverCard": {
         "url": "https://saascity.io/api/mcp/server-card",
-        "checkedAt": "2026-12-21T10:12:30Z",
+        "checkedAt": "2026-12-22T09:55:02Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -31464,7 +31465,7 @@
       },
       "serverCard": {
         "url": "https://seoaeogeo.app/mcp/server-card",
-        "checkedAt": "2026-12-21T10:12:30Z",
+        "checkedAt": "2026-12-22T09:55:02Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -31668,7 +31669,7 @@
       },
       "serverCard": {
         "url": "https://callforme.tel/mcp/server-card",
-        "checkedAt": "2026-12-21T10:12:30Z",
+        "checkedAt": "2026-12-22T09:55:02Z",
         "valid": false,
         "errors": [
           "/ '$schema' is a required property",
@@ -32014,7 +32015,7 @@
       },
       "serverCard": {
         "url": "https://www.taskade.com/mcp/server-card",
-        "checkedAt": "2026-12-21T10:12:30Z",
+        "checkedAt": "2026-12-22T09:55:02Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -32126,7 +32127,7 @@
       },
       "serverCard": {
         "url": "https://zambo.dev/mcp/server-card",
-        "checkedAt": "2026-12-21T10:12:30Z",
+        "checkedAt": "2026-12-22T09:55:02Z",
         "valid": false,
         "errors": [
           "/$schema 'https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json' does not match '^https://static\\\\.modelcontextprotocol\\\\.io/schemas/v1/server-card\\\\.schema\\\\.json$'",
@@ -32297,7 +32298,7 @@
       },
       "serverCard": {
         "url": "https://worldmonitor.app/mcp/server-card",
-        "checkedAt": "2026-12-21T10:12:30Z",
+        "checkedAt": "2026-12-22T09:55:02Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -32343,7 +32344,7 @@
       },
       "serverCard": {
         "url": "https://cheapcarent.com/mcp/server-card",
-        "checkedAt": "2026-12-21T10:12:30Z",
+        "checkedAt": "2026-12-22T09:55:02Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -32389,7 +32390,7 @@
       },
       "serverCard": {
         "url": "https://govisit.ai/mcp/server-card",
-        "checkedAt": "2026-12-21T10:12:30Z",
+        "checkedAt": "2026-12-22T09:55:02Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
