@@ -27216,7 +27216,7 @@
       },
       "serverCard": {
         "url": "https://mcp.aitmpl.com/mcp/server-card",
-        "checkedAt": "2026-12-27T09:54:14Z",
+        "checkedAt": "2026-12-28T10:57:58Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -27974,7 +27974,7 @@
       },
       "serverCard": {
         "url": "https://mcp.gitranks.com/mcp/server-card",
-        "checkedAt": "2026-12-27T09:54:14Z",
+        "checkedAt": "2026-12-28T10:57:58Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -28123,7 +28123,7 @@
       },
       "serverCard": {
         "url": "https://huggingface.co/mcp/server-card",
-        "checkedAt": "2026-12-27T09:54:14Z",
+        "checkedAt": "2026-12-28T10:57:58Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -29633,7 +29633,7 @@
       },
       "serverCard": {
         "url": "https://tday.com/api/mcp/server-card",
-        "checkedAt": "2026-12-27T09:54:14Z",
+        "checkedAt": "2026-12-28T10:57:58Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -30015,7 +30015,7 @@
       },
       "serverCard": {
         "url": "https://mcp.alphai.io/mcp/server-card",
-        "checkedAt": "2026-12-27T09:54:14Z",
+        "checkedAt": "2026-12-28T10:57:58Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -30453,7 +30453,7 @@
       },
       "serverCard": {
         "url": "https://mcp.openany.si/server-card",
-        "checkedAt": "2026-12-27T09:54:14Z",
+        "checkedAt": "2026-12-28T10:57:58Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -30648,7 +30648,7 @@
       },
       "serverCard": {
         "url": "https://mcp.bulkpublish.com/mcp/server-card",
-        "checkedAt": "2026-12-27T09:54:14Z",
+        "checkedAt": "2026-12-28T10:57:58Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -30779,12 +30779,12 @@
       },
       "serverCard": {
         "url": "https://api.databuddy.cc/v1/mcp/server-card",
-        "checkedAt": "2026-12-27T09:54:14Z",
+        "checkedAt": "2026-12-28T10:57:58Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
         "name": "cc.databuddy/databuddy",
-        "version": "267ccd0",
+        "version": "672397f",
         "title": "Databuddy",
         "websiteUrl": "https://www.databuddy.cc",
         "repository": null,
@@ -31273,7 +31273,7 @@
       },
       "serverCard": {
         "url": "https://mcp.pageree.com/server-card",
-        "checkedAt": "2026-12-27T09:54:14Z",
+        "checkedAt": "2026-12-28T10:57:58Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -31432,7 +31432,7 @@
       },
       "serverCard": {
         "url": "https://saascity.io/api/mcp/server-card",
-        "checkedAt": "2026-12-27T09:54:14Z",
+        "checkedAt": "2026-12-28T10:57:58Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -31481,21 +31481,6 @@
         "hash": "bcc00700e964388c",
         "version": "2.12.0",
         "scannedAt": "2026-11-19T03:05:32Z"
-      },
-      "serverCard": {
-        "url": "https://seoaeogeo.app/mcp/server-card",
-        "checkedAt": "2026-12-27T09:54:14Z",
-        "valid": true,
-        "errors": [],
-        "endpointMatches": true,
-        "name": "app.seoaeogeo/seo-aeo-geo",
-        "version": "1.0.0",
-        "title": "SEO·AEO·GEO",
-        "websiteUrl": "https://seoaeogeo.app/agents",
-        "repository": null,
-        "protocolVersions": [
-          "2025-06-18"
-        ]
       }
     },
     {
@@ -31688,7 +31673,7 @@
       },
       "serverCard": {
         "url": "https://callforme.tel/mcp/server-card",
-        "checkedAt": "2026-12-27T09:54:14Z",
+        "checkedAt": "2026-12-28T10:57:58Z",
         "valid": false,
         "errors": [
           "/ '$schema' is a required property",
@@ -32034,7 +32019,7 @@
       },
       "serverCard": {
         "url": "https://www.taskade.com/mcp/server-card",
-        "checkedAt": "2026-12-27T09:54:14Z",
+        "checkedAt": "2026-12-28T10:57:58Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -32146,7 +32131,7 @@
       },
       "serverCard": {
         "url": "https://zambo.dev/mcp/server-card",
-        "checkedAt": "2026-12-27T09:54:14Z",
+        "checkedAt": "2026-12-28T10:57:58Z",
         "valid": false,
         "errors": [
           "/$schema 'https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json' does not match '^https://static\\\\.modelcontextprotocol\\\\.io/schemas/v1/server-card\\\\.schema\\\\.json$'",
@@ -32317,7 +32302,7 @@
       },
       "serverCard": {
         "url": "https://worldmonitor.app/mcp/server-card",
-        "checkedAt": "2026-12-27T09:54:14Z",
+        "checkedAt": "2026-12-28T10:57:58Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -32363,7 +32348,7 @@
       },
       "serverCard": {
         "url": "https://cheapcarent.com/mcp/server-card",
-        "checkedAt": "2026-12-27T09:54:14Z",
+        "checkedAt": "2026-12-28T10:57:58Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -32409,7 +32394,7 @@
       },
       "serverCard": {
         "url": "https://govisit.ai/mcp/server-card",
-        "checkedAt": "2026-12-27T09:54:14Z",
+        "checkedAt": "2026-12-28T10:57:58Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
